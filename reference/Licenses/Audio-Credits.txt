@@ -1,0 +1,17 @@
+User-supplied audio used at the user's request for this project:
+
+Music: Track11-Net-Side Confide.wav (original filename uses a Unicode hyphen).
+Puck/rail hit: 868472__sokworks__knock-box-2.wav.
+
+The music was downmixed to mono and converted to YM2610 ADPCM-B at 22.05 kHz.
+The hit was trimmed, downmixed and converted to YM2610 ADPCM-A (~18.5185 kHz).
+Full-length music loops with brief edge fades; hit volume follows impact strength.
+Audio source hashes, durations and conversion settings are in Source/game/audio/audio.json.
+Source WAVs are not duplicated in this package. Converted samples are included
+for reproducible ROM builds. Rights to the supplied recordings remain with their
+respective owners; the original-code MIT notice does not license these recordings.
+
+Hardware/format references used while implementing the original sound driver:
+https://www.ajworld.net/neogeodev/ym2610am2.html
+https://wiki.neogeodev.org/index.php/ADPCM_codecs
+The original encoders follow the formats implemented by FBNeo's sound chips.

@@ -1,0 +1,55 @@
+{
+  "music": {
+    "source": "Track11\u2010Net-Side Confide.wav",
+    "source_sha256": "ce26a29d53afb8a472c7c50378606949cf6ca113cd89b16dd8ea427c8ee3f17d",
+    "rate": 22050,
+    "seconds": 307.4,
+    "start": 65536,
+    "end": 3454719,
+    "delta_n": 26011,
+    "codec": "YM2610 ADPCM-B",
+    "loop": "complete track; short fade at beginning/end"
+  },
+  "hit": {
+    "source": "868472__sokworks__knock-box-2.wav",
+    "source_sha256": "f524f5661b5f85f9f666f58f4c5004b40e55989515f14dc7e99921a6ad87462d",
+    "rate": 18519,
+    "seconds": 0.15071008153788001,
+    "start": 0,
+    "end": 1535,
+    "codec": "YM2610 ADPCM-A"
+  },
+  "sample_rom_bytes": 4194304,
+  "start": {
+    "start": 3473408,
+    "end": 3489535,
+    "bytes": 16128,
+    "source_seconds": 1.719841,
+    "encoded_seconds": 1.741824,
+    "source_name": "350433__bevibeldesign__horn-stabs-entrance.aiff",
+    "source_sha256": "5401f4cf18e88aa6bac17a21f0bfe85d9394e29c6b3a17d122638c7deb51485b",
+    "codec": "ADPCM-A",
+    "rate": 18518.51851851852
+  },
+  "win": {
+    "start": 3489536,
+    "end": 3563775,
+    "bytes": 74240,
+    "source_seconds": 8.0,
+    "encoded_seconds": 8.01792,
+    "source_name": "518750__lightbulbafagd__triumph-jingle.ogg",
+    "source_sha256": "10d3e7ca87595c3d4f6692c3dbb675c5325241bb10d3078211880bc2c40dad71",
+    "codec": "ADPCM-A",
+    "rate": 18518.51851851852
+  },
+  "hit_soft": {
+    "start": 3563776,
+    "end": 3564287,
+    "rate": 18518.51851851852,
+    "encoded_seconds": 0.055296,
+    "source": "Shortened, gently filtered/enveloped derivative of hit",
+    "source_encoded_sha256": "a0a8ccc4d050296402660375fbe8cc5fba5dc63ee5b91aacc6c74f39acb47101",
+    "codec": "ADPCM-A",
+    "bytes": 512
+  }
+}
